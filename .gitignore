@@ -1,0 +1,29 @@
+# Build
+bin/
+obj/
+
+
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Rider / VSCode / Visual Studio
+.idea/
+.vscode/
+*.csproj.user
+
+*.log
+*.tmp
+
+*.exe
+*.dll
+*.pdb
+
+packages/
+*.nupkg
+
+.DS_Store
+Thumbs.db
+
+songs.json
