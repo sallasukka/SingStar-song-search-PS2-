@@ -1,14 +1,14 @@
 # Build
 bin/
 obj/
-
-
 *.user
-*.userosscache
 *.suo
+*.cache
+*.pdb
+*.userosscache
 *.userprefs
 
-# Rider / VSCode / Visual Studio
+# VSCode / Visual Studio
 .idea/
 .vscode/
 *.csproj.user
@@ -27,3 +27,33 @@ packages/
 Thumbs.db
 
 songs.json
+
+.DS_Store
+Thumbs.db
+
+*.swp
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+node_modules/
+dist/
+build/
+.cache/
+.eslintcache
+
+vite.config.ts.timestamp*
+vite.config.js.timestamp*
+.vite/
+
+.env
+.env.local
+.env.*.local
+
+coverage/
+tmp/
+temp/
