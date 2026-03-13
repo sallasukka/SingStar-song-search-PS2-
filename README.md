@@ -10,10 +10,16 @@ In the UI:
 - user can list all tracklists from the games
 - user can search for songs to sing
 
-Technologies used:
+Technologies used / Backend:
 - .NET + C#
 - HtmlAgilityPack
 - System.Text.Json
+- AWS S3
+
+Technologies used / Frontend:
+- React
+- Vite
+
 
 To be developed:
 - UI
