@@ -22,3 +22,5 @@ To be developed:
 How to run:
 dotnet add package HtmlAgilityPack
 dotnet run
+/
+npm run
