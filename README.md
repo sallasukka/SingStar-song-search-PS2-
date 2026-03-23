@@ -26,7 +26,6 @@ To be developed:
 - Search function
 
 How to run:
-dotnet add package HtmlAgilityPack
-dotnet run
+- dotnet run
 /
-npm run
+- npm run
