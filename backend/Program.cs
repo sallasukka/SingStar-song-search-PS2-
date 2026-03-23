@@ -16,7 +16,9 @@ class Program
     { "SingStar Legends", "SingStar_Legends" },
     { "SingStar Pop Hits", "SingStar_Pop_Hits" },
     { "SingStar Rock Ballads", "SingStar_Rock_Ballads" },
-    { "SingStar Rocks!", "SingStar_Rocks!" }
+    { "SingStar Rocks!", "SingStar_Rocks!" },
+    { "SingStar Anthems", "SingStar_Anthems" }
+
 };
         //var songs = await WikipediaScraper.ScrapeSingleGameAsync(url, "SingStar Legends");
 
@@ -42,6 +44,11 @@ class Program
         {
             Console.WriteLine($"{song.game}: {song.artist} - {song.title}");
         }
+
+        // Lisää manuaaliset biisit
+        allSongs.AddRange(ManualSongs.Get());
+
+        Console.WriteLine($"Total songs: {allSongs.Count}");
 
         //make json of all songs
         string json = JsonSerializer.Serialize(allSongs, new JsonSerializerOptions
