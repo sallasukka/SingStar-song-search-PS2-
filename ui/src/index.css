@@ -1,7 +1,8 @@
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 500;
+  line-height: 2;
+  font-weight: 300;
+  font-size: larger;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -30,7 +31,7 @@ a:hover {
 }
 
 h1 {
-  font-size: 3.5em;
+  font-size: 5em;
   line-height: 1.1;
   color: black;
   text-align: center;
@@ -70,5 +71,32 @@ button:focus-visible {
   button {
     background-color: #f9f9f9;
   }
+}
 
+.song-card {
+  border: 2px solid #ccc;
+  border-radius: 20px;
+  padding: 16px 24px;
+  margin: 12px auto;
+  max-width: 700px;
+  background-color: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.song-card:hover {
+  border-color: #646cff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+  transition: all 0.2s ease;
+}
+
+.song-card.selected {
+  background-color: #b0b0b0;
+  border-color: #888;
+  color: #444;
+}
+
+.song-card {
+  cursor: pointer;
 }
