@@ -1,0 +1,1402 @@
+[
+    {
+        "artist": "ABBA",
+        "title": "\u0022Chiquitita\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Dancing Queen\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Does Your Mother Know\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Fernando\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Gimme! Gimme! Gimme! (A Man After Midnight)\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022I Do, I Do, I Do, I Do, I Do\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Knowing Me, Knowing You\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Mamma Mia\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Money, Money, Money\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022One of Us\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Ring Ring\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022SOS\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Summer Night City\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Super Trouper\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Take a Chance on Me\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Thank You for the Music\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022The Name of the game\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022The Winner Takes It All\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Voulez-Vous\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "ABBA",
+        "title": "\u0022Waterloo\u0022",
+        "game": "SingStar ABBA"
+    },
+    {
+        "artist": "Alicia Keys",
+        "title": "\u0022Fallin\u0027\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Ashford \u0026 Simpson",
+        "title": "\u0022Solid\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Bill Withers",
+        "title": "\u0022Ain\u0027t No Sunshine\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Blu Cantrell",
+        "title": "\u0022Hit \u0027Em Up Style (Oops!)\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Bob Marley",
+        "title": "\u0022No Woman, No Cry\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Buggles",
+        "title": "\u0022Video Killed the Radio Star\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Busted",
+        "title": "\u0022Year 3000\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Cyndi Lauper",
+        "title": "\u0022Girls Just Wanna Have Fun\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Destiny\u0027s Child",
+        "title": "\u0022Survivor\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Dido",
+        "title": "\u0022White Flag\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Duran Duran",
+        "title": "\u0022Hungry Like the Wolf\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Elton John \u0026 Kiki Dee",
+        "title": "\u0022Don\u0027t Go Breaking My Heart\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Elvis Presley",
+        "title": "\u0022Way Down\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Franz Ferdinand",
+        "title": "\u0022Take Me Out\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "George Michael",
+        "title": "\u0022Faith\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Jamiroquai",
+        "title": "\u0022Cosmic Girl\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Javine",
+        "title": "\u0022Real Things\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Kylie Minogue",
+        "title": "\u0022I Should Be So Lucky\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Little Richard",
+        "title": "\u0022Tutti Frutti\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Maroon 5",
+        "title": "\u0022This Love\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Natasha Bedingfield",
+        "title": "\u0022Single\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Pink",
+        "title": "\u0022Just Like a Pill\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Scissor Sisters",
+        "title": "\u0022Take Your Mama\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Sonny \u0026 Cher",
+        "title": "\u0022I Got You Babe\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Spandau Ballet",
+        "title": "\u0022Gold\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Spice Girls",
+        "title": "\u0022Who Do You Think You Are\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "The Beautiful South",
+        "title": "\u0022A Little Time\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "The Foundations",
+        "title": "\u0022Build me up buttercup\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "The Police",
+        "title": "\u0022Every Breath You Take\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Tiffany",
+        "title": "\u0022I Think We\u0027re Alone Now\u0022",
+        "game": "SingStar Party"
+    },
+    {
+        "artist": "Alice Cooper",
+        "title": "\u0022Poison\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Belinda Carlisle",
+        "title": "\u0022Heaven Is a Place on Earth\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Billy Joel",
+        "title": "\u0022Uptown Girl\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Blondie",
+        "title": "\u0022Atomic\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Culture Club",
+        "title": "\u0022Karma Chameleon\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "The Cure",
+        "title": "\u0022Just Like Heaven\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Dexys Midnight Runners",
+        "title": "\u0022Come On Eileen\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Dolly Parton",
+        "title": "\u00229 to 5\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Duran Duran",
+        "title": "\u0022Rio\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Erasure",
+        "title": "\u0022A Little Respect\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Europe",
+        "title": "\u0022The Final Countdown\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Fairground Attraction",
+        "title": "\u0022Perfect\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Foreigner",
+        "title": "\u0022I Want to Know What Love Is\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Frankie Goes to Hollywood",
+        "title": "\u0022The Power of Love\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Kate Bush",
+        "title": "\u0022Running Up That Hill\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Katrina and the Waves",
+        "title": "\u0022Walking on Sunshine\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Madness",
+        "title": "\u0022Our House\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Madonna",
+        "title": "\u0022Material Girl\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Marillion",
+        "title": "\u0022Kayleigh\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Nena",
+        "title": "\u002299 Red Balloons\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "The Pretenders",
+        "title": "\u0022Brass in Pocket\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Run\u2013D.M.C.",
+        "title": "\u0022It\u0027s Tricky\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Simple Minds",
+        "title": "\u0022Don\u0027t You (Forget About Me)\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Soft Cell",
+        "title": "\u0022Tainted Love\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Starship",
+        "title": "\u0022We Built This City\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Survivor",
+        "title": "\u0022Eye of the Tiger\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Tears for Fears",
+        "title": "\u0022Everybody Wants to Rule the World\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Tina Turner",
+        "title": "\u0022The Best\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Vanilla Ice",
+        "title": "\u0022Ice Ice Baby\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Wham!",
+        "title": "\u0022Wake Me Up Before You Go-Go\u0022",
+        "game": "SingStar \u002780s"
+    },
+    {
+        "artist": "Aki Sirkesalo",
+        "title": "\u0022Naispaholainen\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Anssi Kela",
+        "title": "\u0022Milla\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Aretha Franklin",
+        "title": "\u0022Respect\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Black Sabbath",
+        "title": "\u0022Paranoid\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Depeche Mode",
+        "title": "\u0022Enjoy the Silence\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Don Huonot",
+        "title": "\u0022Riidankylv\u00E4j\u00E4\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Eppu Normaali",
+        "title": "\u0022Tahroja paperilla\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "HIM",
+        "title": "\u0022Right Here in My Arms\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Indica",
+        "title": "\u0022Ikuinen virta\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "J. Karjalainen ja mustat lasit",
+        "title": "\u0022Doris\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "The Jackson 5",
+        "title": "\u0022I Want You Back\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "John Lennon",
+        "title": "\u0022Imagine\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Lordi",
+        "title": "\u0022Hard Rock Hallelujah\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Lynyrd Skynyrd",
+        "title": "\u0022Sweet Home Alabama\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Madonna",
+        "title": "\u0022Papa Don\u0027t Preach\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Nelj\u00E4 Ruusua",
+        "title": "\u0022Juppihippipunkkari\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Nirvana",
+        "title": "\u0022Smells Like Teen Spirit\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Pelle Miljoona",
+        "title": "\u0022Moottoritie on kuuma\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Pet Shop Boys",
+        "title": "\u0022Always on My Mind\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "PMMP",
+        "title": "\u0022Pikkuveli\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "The Police",
+        "title": "\u0022Roxanne\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Popeda",
+        "title": "\u0022Pitk\u00E4 kuuma kes\u00E4\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "The Rasmus",
+        "title": "\u0022In the Shadows\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "The Righteous Brothers",
+        "title": "\u0022Unchained Melody\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Sam Cooke",
+        "title": "\u0022Wonderful World\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Samuli Edelmann \u0026 Sani",
+        "title": "\u0022Tuhat y\u00F6t\u00E4\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Suurl\u00E4hettil\u00E4\u00E4t",
+        "title": "\u0022Elokuun 11.\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Tina Turner",
+        "title": "\u0022What\u0027s Love Got to Do with It?\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Y\u00F6",
+        "title": "\u0022Joutsenlaulu\u0022",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Whitney Houston",
+        "title": "The Greatest love of all",
+        "game": "SingStar Legends"
+    },
+    {
+        "artist": "Akon",
+        "title": "\u0022Lonely\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "All Saints",
+        "title": "\u0022Black Coffee\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Ashlee Simpson",
+        "title": "\u0022Boyfriend\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Avril Lavigne",
+        "title": "\u0022My Happy Ending\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Britney Spears",
+        "title": "\u0022...Baby One More Time\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Cascada",
+        "title": "\u0022Everytime We Touch\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Corrine Bailey Rae",
+        "title": "\u0022Put Your Records On\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Daniel Powter",
+        "title": "\u0022Bad Day\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Dannii Minogue",
+        "title": "\u0022I Begin To Wonder\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Evanescence",
+        "title": "\u0022Bring Me To Life\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Fall Out Boy",
+        "title": "\u0022Dance, Dance\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Girls Aloud",
+        "title": "\u0022No Good Advice\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Goldfrapp",
+        "title": "\u0022Ooh La La\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Jamelia",
+        "title": "\u0022Beware Of The Dog\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "James Morrison",
+        "title": "\u0022You Give Me Something\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Jennifer Lopez",
+        "title": "\u0022Jenny From The Block\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "JoJo",
+        "title": "\u0022Leave (Get Out)\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Lemar",
+        "title": "\u0022It\u0027s Not That Easy\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Lily Allen",
+        "title": "\u0022Littlest Things\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "My Chemical Romance",
+        "title": "\u0022Helena\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Nelly Furtado feat. Timbaland",
+        "title": "\u0022Promiscuous\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Norah Jones",
+        "title": "\u0022Don\u0027t Know Why\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Orson",
+        "title": "\u0022Bright Idea\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Razorlight",
+        "title": "\u0022Golden Touch\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Rihanna",
+        "title": "\u0022SOS\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Scissor Sisters",
+        "title": "\u0022I Don\u0027t Feel Like Dancin\u0027\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Sugababes",
+        "title": "\u0022Push The Button\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Travis",
+        "title": "\u0022Sing\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "U2",
+        "title": "\u0022Beautiful Day\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Will Young",
+        "title": "\u0022Switch It On\u0022",
+        "game": "SingStar Pop Hits"
+    },
+    {
+        "artist": "Air Supply",
+        "title": "\u0022All Out Of Love\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Alannah Myles",
+        "title": "\u0022Black Velvet\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Anastacia",
+        "title": "\u0022Left Outside Alone\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Avril Lavigne",
+        "title": "\u0022I\u0027m With You\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Boston",
+        "title": "\u0022More Than A Feeling\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Boy Meets Girl",
+        "title": "\u0022Waiting For A Star To Fall\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "The Calling",
+        "title": "\u0022Wherever You Will Go\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Cutting Crew",
+        "title": "\u0022(I Just) Died In Your Arms\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Cyndi Lauper",
+        "title": "\u0022Time After Time\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Duran Duran",
+        "title": "\u0022Ordinary World\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Europe",
+        "title": "\u0022Carrie\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Heart",
+        "title": "\u0022Alone\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Jon Secada",
+        "title": "\u0022Just Another Day (Without You)\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Lone Star",
+        "title": "\u0022Amazed\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Marc Cohn",
+        "title": "\u0022Walking In Memphis\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Meat Loaf",
+        "title": "\u0022I\u0027d Do Anything For Love (But I Won\u0027t Do That)\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Mr Big",
+        "title": "\u0022To Be With You\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Mr Mister",
+        "title": "\u0022Broken Wings\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Mr Mister",
+        "title": "\u0022Kyrie\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Nickelback",
+        "title": "\u0022How You Remind Me\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Nilsson",
+        "title": "\u0022Without You\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Poison",
+        "title": "\u0022Every Rose Has Its Thorn\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Queen",
+        "title": "\u0022The Show Must Go On\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Roxette",
+        "title": "\u0022It Must Have Been Love\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Roxette",
+        "title": "\u0022Listen To Your Heart\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Starship",
+        "title": "\u0022Nothing\u0027s Gonna Stop Us Now\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Sugababes",
+        "title": "\u0022Too Lost In You\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Tina Arena",
+        "title": "\u0022Chains\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Toto",
+        "title": "\u0022Africa\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "T\u0027Pau",
+        "title": "\u0022China In Your Hand\u0022",
+        "game": "SingStar Rock Ballads"
+    },
+    {
+        "artist": "Bloc Party",
+        "title": "\u0022Banquet\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Blur",
+        "title": "\u0022Song 2\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Bowling For Soup",
+        "title": "\u00221985\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "The Bravery",
+        "title": "\u0022An Honest Mistake\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "The Cardigans",
+        "title": "\u0022My Favourite Game\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Coldplay",
+        "title": "\u0022Speed of Sound\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Deep Purple",
+        "title": "\u0022Smoke On The Water\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Franz Ferdinand",
+        "title": "\u0022Do You Want To\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Gwen Stefani",
+        "title": "\u0022What You Waiting For?\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Hard-Fi",
+        "title": "\u0022Hard to Beat\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "The Hives",
+        "title": "\u0022Hate to Say I Told You So\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Hole",
+        "title": "\u0022Celebrity Skin\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Jet",
+        "title": "\u0022Are You Gonna Be My Girl?\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Kasabian",
+        "title": "\u0022Club Foot\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Keane",
+        "title": "\u0022Everybody\u0027s Changing\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "The Killers",
+        "title": "\u0022Somebody Told Me\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Kings of Leon",
+        "title": "\u0022The Bucket\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "KT Tunstall",
+        "title": "\u0022Black Horse And The Cherry Tree\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Max\u00EFmo Park",
+        "title": "\u0022Apply Some Pressure\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Nirvana",
+        "title": "\u0022Come As You Are\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "The Offspring",
+        "title": "\u0022Self Esteem\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Queen",
+        "title": "\u0022Don\u0027t Stop Me Now\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Queens of the Stone Age",
+        "title": "\u0022Go With The Flow\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Razorlight",
+        "title": "\u0022Somewhere Else\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "The Rolling Stones",
+        "title": "\u0022Paint It, Black\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Scorpions",
+        "title": "\u0022Wind Of Change\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Snow Patrol",
+        "title": "\u0022Run\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Stereophonics",
+        "title": "\u0022Dakota\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Thin Lizzy",
+        "title": "\u0022The Boys Are Back in Town\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "The Undertones",
+        "title": "\u0022Teenage Kicks\u0022",
+        "game": "SingStar Rocks!"
+    },
+    {
+        "artist": "Bananarama",
+        "title": "\u0022I Heard a Rumour\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Bonnie Tyler",
+        "title": "\u0022Total Eclipse of the Heart\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Bucks Fizz",
+        "title": "\u0022Making Your Mind Up\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Candi Staton",
+        "title": "\u0022Young Hearts Run Free\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Charlene",
+        "title": "\u0022I\u0027ve Never Been to Me\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Charlotte Church",
+        "title": "\u0022Crazy Chick\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Cher",
+        "title": "\u0022If I Could Turn Back Time\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Dead or Alive",
+        "title": "\u0022You Spin Me Round (Like a Record)\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Girls Aloud",
+        "title": "\u0022Biology\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Gloria Gaynor",
+        "title": "\u0022I Will Survive\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Kim Wilde",
+        "title": "\u0022Kids in America\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "LeAnn Rimes",
+        "title": "\u0022Can\u0027t Fight the Moonlight\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "The Pussycat Dolls",
+        "title": "\u0022Don\u0027t Cha\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Queen",
+        "title": "\u0022Radio Ga Ga\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Scissor Sisters",
+        "title": "\u0022Laura\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Steps",
+        "title": "\u0022Deeper Shade of Blue\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Take That (featuring Lulu)",
+        "title": "\u0022Relight My Fire\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Ultra Nat\u00E9",
+        "title": "\u0022Free\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "The Weather Girls",
+        "title": "\u0022It\u0027s Raining Men\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Whitney Houston",
+        "title": "\u0022I Wanna Dance with Somebody (Who Loves Me)\u0022",
+        "game": "SingStar Anthems"
+    },
+    {
+        "artist": "Aikakone",
+        "title": "Odota",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Anna Eriksson",
+        "title": "Huojuva talo",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Anna Abreu",
+        "title": "End of Love",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Cheek",
+        "title": "Liekeiss\u00E4",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Disco",
+        "title": "Ilkeit\u00E4 asioita",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Don Huonot",
+        "title": "Seireeni",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Elastinen",
+        "title": "Anna soida",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Eppu Normaali",
+        "title": "Joka p\u00E4iv\u00E4 ja jokaikinen y\u00F6",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Eppu Normaali",
+        "title": "Suolaista sadetta",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Fintelligens",
+        "title": "Hoida homma",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Happoradio",
+        "title": "Che Guevara",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Happoradio",
+        "title": "Hirsipuu",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Irina",
+        "title": "Pokka",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Jonna Tervomaa",
+        "title": "L\u00E4pikulkumatkalla",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Jonna Tervomaa",
+        "title": "Rakkauden haudalla",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Kemopetrol",
+        "title": "Child is my name",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Kim Herold",
+        "title": "Social butterfly",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Kristiina Wheeler",
+        "title": "Sunny day",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Movetron",
+        "title": "Ei kenenk\u00E4\u00E4n maa",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Negative",
+        "title": "Won\u0027t let go",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Neon 2",
+        "title": "T\u00E4ss\u00E4 talossa",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Olavi Uusivirta",
+        "title": "On niin helppoo olla onnellinen",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "PMMP",
+        "title": "Joutsenet",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "PMMP",
+        "title": "Matkalaulu",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Retropop",
+        "title": "Pieni ja ihmeellinen",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Scandinavian music group",
+        "title": "H\u00F6lm\u00F6 rakkaus",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Scandinavian music group",
+        "title": "Minne katosi p\u00E4iv\u00E4t",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "The Rasmus",
+        "title": "Livin\u0027 in a world without you",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Ultra bra",
+        "title": "Sin\u00E4 l\u00E4hdit pois",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Uniklubi",
+        "title": "Kaikki mit\u00E4 m\u00E4 annoin",
+        "game": "SingStar Suomipop"
+    },
+    {
+        "artist": "Apulanta",
+        "title": "Pahempi toistaan",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Apulanta",
+        "title": "Viisaus ei asu meiss\u00E4",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Ari Koivunen",
+        "title": "Hear my call",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "CMX",
+        "title": "Ruoste",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Don Huonot",
+        "title": "Hyv\u00E4\u00E4 y\u00F6t\u00E4 ja huomenta",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Egotrippi",
+        "title": "Matkustaja",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Eppu Normaali",
+        "title": "Vuonna \u002785",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Hanna Pakarinen",
+        "title": "Leave me alone",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Indica",
+        "title": "Linnansa vanki",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Irina",
+        "title": "Kymmenen kirosanaa",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Kotiteollisuus",
+        "title": "T\u00E4m\u00E4n taivaan alla",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Kotiteollisuus",
+        "title": "Helvetist\u00E4 it\u00E4\u00E4n",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Leevi and the Leavings",
+        "title": "Pohjois-Karjala",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Leevi and the Leavings",
+        "title": "Laura Jenna Ellinoora Alexandra Camilla Jurvanen",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Lovex",
+        "title": "Guardian Angel",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Maija Vilkkumaa",
+        "title": "Ingalsin Laura",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Nelj\u00E4 Baritonia",
+        "title": "Popmusiikkia",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Nelj\u00E4 Ruusua",
+        "title": "Hunningolla",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Nelj\u00E4 Ruusua",
+        "title": "Valuva taivas",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Paula Koivuniemi",
+        "title": "Kuuntelen Tomppaa",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "PMMP",
+        "title": "Rusketusraidat",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "PMMP",
+        "title": "T\u00E4ss\u00E4 el\u00E4m\u00E4 on",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Popeda",
+        "title": "Tahdotko mut tosiaan",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Stella",
+        "title": "Aamun kuiskaus",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Stella",
+        "title": "Korkokeng\u00E4t",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "TikTak",
+        "title": "Lopeta",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "TikTak",
+        "title": "Heilutaan",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Uniklubi",
+        "title": "Huomenna",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Von Hertzen Brothers",
+        "title": "Let thy will be done",
+        "game": "SingStar Suomirock"
+    },
+    {
+        "artist": "Y\u00F6",
+        "title": "Rakkaus on lumivalkoinen",
+        "game": "SingStar Suomirock"
+    }
+]

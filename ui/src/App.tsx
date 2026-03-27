@@ -2,9 +2,11 @@ import { useState, useEffect } from "react";
 import type { Song } from "./Song";
 import './index.css'
 
+
 export default function Home() {
   const [songs, setSongs] = useState<Song[]>([]);
   const [loading, setLoading] = useState(true);
+
 
   useEffect(() => {
     fetch(`https://singstar-songs.s3.eu-north-1.amazonaws.com/songs.json?t=${Date.now()}`)
@@ -24,13 +26,22 @@ export default function Home() {
       });
   }, []);
 
-  const [selected, setSelected] = useState<number[]>([]);
-
-  const toggleSong = (index: number) => {
+  const [selected, setSelected] = useState<string[]>([]);
+  const toggleSong = (id: string) => {
     setSelected(prev =>
-      prev.includes(index) ? prev.filter(i => i !== index) : [...prev, index]
+      prev.includes(id) ? prev.filter(i => i !== id) : [...prev, id]
     );
   };
+
+
+  const [query, setQuery] = useState("");
+
+  const filteredSongs = songs.filter(song =>
+    `${song.title} ${song.artist} ${song.game}`
+      .toLowerCase()
+      .includes(query.toLowerCase())
+  );
+
 
   if (loading) {
     return <p>Loading songs... just a sec</p>;
@@ -39,18 +50,35 @@ export default function Home() {
   return (
     <div>
       <h1>SingStar Songs</h1>
-
+      <div style={{ textAlign: "center" }}>
+        <input
+          type="text"
+          placeholder="Search for artist, song or game..."
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          style={{
+            padding: "10px",
+            width: "100%",
+            maxWidth: "400px",
+            marginBottom: "20px",
+          }}
+        />
+      </div>
       <ul style={{ listStyle: "none", padding: 0 }}>
-        {songs.map((song, index) => (
-          <div key={index}
-            className={`song-card ${selected.includes(index) ? "selected" : ""}`}
-            onClick={() => toggleSong(index)}
-          >
-            <strong>{song.title}</strong> - {song.artist}({song.game})
-          </div>
-        ))
-        }
-      </ul >
-    </div >
+        {filteredSongs.map((song) => {
+          const id = `${song.title}-${song.artist}-${song.game}`;
+
+          return (
+            <div
+              key={id}
+              className={`song-card ${selected.includes(id) ? "selected" : ""}`}
+              onClick={() => toggleSong(id)}
+            >
+              <strong>{song.title}</strong> - {song.artist} ({song.game})
+            </div>
+          );
+        })}
+      </ul>
+    </div>
   );
 }
